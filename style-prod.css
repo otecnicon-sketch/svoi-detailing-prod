@@ -45,7 +45,7 @@ main { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gut); }
 .s-hero__bg::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--c-canvas) 40%, transparent), var(--c-canvas) 96%); }
 /* фото бизнеса крупно в левой колонке: владелец узнаёт своё место с первого экрана */
 .s-hero__photo { margin: 30px 0 0; }
-.s-hero__photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 5%; border-radius: var(--r); border: 1px solid var(--hair); }
+.s-hero__photo img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: 50% 42%; border-radius: var(--r); border: 1px solid var(--hair); }
 .s-hero__photo figcaption { margin-top: 8px; font-size: .84rem; color: var(--c-ink-soft); }
 .s-eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--c-accent-deep, var(--c-accent)); margin-bottom: 16px; }
 .s-hero h1 { font-size: calc(clamp(2.1rem, 4.4vw, 3.7rem) * var(--h1k, 1)); overflow-wrap: break-word; hyphens: auto; }
